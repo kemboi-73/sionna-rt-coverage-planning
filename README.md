@@ -1,2 +1,4 @@
-# sionna-rt-coverage-planning
-Optimizing cellular tower placement with ray-traced coverage maps in NVIDIA Sionna RT: grid search, multi-tower planning and diminishing-returns analysis.
+# Ray-Traced Coverage Planning with NVIDIA Sionna RT
+
+Finding where to put cell towers using GPU ray tracing, and measuring
+how much each extra tower actually helps.
